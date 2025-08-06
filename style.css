@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: white;
+  background-color: #000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111;
+  padding: 15px 30px;
+}
+
+.logo {
+  color: gold;
+  font-weight: bold;
+}
+
+.nav-links a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+}
+
+.right-side {
+  display: flex;
+  align-items: center;
+}
+
+.right-side select {
+  margin-right: 10px;
+  padding: 5px;
+  background-color: #000;
+  color: white;
+  border: none;
+}
+
+.play-btn {
+  background-color: gold;
+  color: black;
+  padding: 10px 15px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hero {
+  background: url(./background.png) no-repeat center center/cover;
+  height: 90vh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.platform-buttons {
+  margin-bottom: 20px;
+}
+
+.pc-btn, .console-btn {
+  padding: 10px 20px;
+  font-weight: bold;
+  margin: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.pc-btn {
+  background-color: gold;
+  color: black;
+}
+
+.console-btn {
+  background-color: black;
+  color: white;
+  border: 2px solid white;
+}
+
+.hero-text {
+  background-color: rgba(255, 194, 52, 0.8);
+  padding: 20px 30px;
+  border-radius: 5px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  background-color: #000;
+  padding: 10px 30px;
+  font-size: 14px;
+}
+
+.footer-icons span {
+  margin-left: 10px;
+}
